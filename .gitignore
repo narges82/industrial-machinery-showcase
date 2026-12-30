@@ -1,0 +1,69 @@
+# Local user reference brief (excluded so the committed repository stays 100% English)
+helper.md
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
+
+# Next.js / Frontend build outputs
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+.cache/
+
+# Testing & coverage
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.nyc_output/
+*.lcov
+
+# Environment & secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets/
+
+# Logs & runtime
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pids
+*.pid
+*.seed
+
+# Database local files
+*.sqlite
+*.sqlite3
+*.db
+prisma/dev.db*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Temporary & scratch files
+tmp/
+temp/
+*.tmp
+.agents/tmp/
