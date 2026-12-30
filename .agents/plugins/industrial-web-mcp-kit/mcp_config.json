@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "industrial-web-mcp-kit-playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--headless"]
+    },
+    "industrial-web-mcp-kit-context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    },
+    "industrial-web-mcp-kit-memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@latest"]
+    }
+  }
+}
