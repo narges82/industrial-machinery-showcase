@@ -1,0 +1,12 @@
+{
+  "name": "industrial-web-mcp-kit",
+  "displayName": "Industrial Web Dev MCP Kit",
+  "version": "1.0.0",
+  "description": "Curated zero-secret MCP servers (Playwright browser testing, Context7 live docs, persistent memory) for full-stack web development. Ships disabled by default; enable after review.",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Verify the live presentation homepage with Playwright across desktop and mobile viewports",
+    "Look up the latest GSAP ScrollTrigger and Next.js documentation using Context7",
+    "Check mcp_config.full.example.json to enable optional GitHub, Postgres, or Semgrep MCP servers"
+  ]
+}

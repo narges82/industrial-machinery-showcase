@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a defect in the website, animations, API, tests, or repo tooling
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: What happened vs. what you expected (in English)?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Navigate to ...
+        2. Trigger ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical (live presentation blocker or security issue)
+        - High (broken feature or API failure)
+        - Medium (visual or UX defect)
+        - Low (minor polish or typo)
+    validations:
+      required: true

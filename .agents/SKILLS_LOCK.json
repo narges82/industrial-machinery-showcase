@@ -1,0 +1,294 @@
+{
+    "schemaVersion":  1,
+    "description":  "Pinned provenance manifest for all external GitHub skills vendored into .agents/skills/",
+    "skills":  [
+                   {
+                       "name":  "gsap-core",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-core",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-timeline",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-timeline",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-scrolltrigger",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-scrolltrigger",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-plugins",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-plugins",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-react",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-react",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-performance",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-performance",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "gsap-utils",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/greensock/gsap-skills.git",
+                       "commitSha":  "aed9cfd3277740755f6bfc1155c7aa645403b760",
+                       "sourcePath":  "skills/gsap-utils",
+                       "license":  "See upstream greensock/gsap-skills LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "frontend-design",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/anthropics/skills.git",
+                       "commitSha":  "719bc4d770751e89b8937629f83a2f87bcdef070",
+                       "sourcePath":  "skills/frontend-design",
+                       "license":  "Upstream anthropics/skills (Apache-2.0)",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "webapp-testing",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/anthropics/skills.git",
+                       "commitSha":  "719bc4d770751e89b8937629f83a2f87bcdef070",
+                       "sourcePath":  "skills/webapp-testing",
+                       "license":  "Upstream anthropics/skills (Apache-2.0)",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "vercel-composition-patterns",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/vercel-labs/agent-skills.git",
+                       "commitSha":  "18e8440f8e9eebe072fe1617bf19af957e942a97",
+                       "sourcePath":  "skills/composition-patterns",
+                       "license":  "Upstream vercel-labs/agent-skills",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "vercel-react-view-transitions",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/vercel-labs/agent-skills.git",
+                       "commitSha":  "18e8440f8e9eebe072fe1617bf19af957e942a97",
+                       "sourcePath":  "skills/react-view-transitions",
+                       "license":  "Upstream vercel-labs/agent-skills",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "web-design-guidelines",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/vercel-labs/agent-skills.git",
+                       "commitSha":  "18e8440f8e9eebe072fe1617bf19af957e942a97",
+                       "sourcePath":  "skills/web-design-guidelines",
+                       "license":  "Upstream vercel-labs/agent-skills",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "playwright-cli",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/microsoft/playwright-cli.git",
+                       "commitSha":  "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+                       "sourcePath":  "skills/playwright-cli",
+                       "license":  "Apache-2.0",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "web-perf",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/cloudflare/skills.git",
+                       "commitSha":  "632f781b4a1f889050af7dbf70e83375135ba1ad",
+                       "sourcePath":  "skills/web-perf",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "supabase-postgres-best-practices",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/supabase/agent-skills.git",
+                       "commitSha":  "c9be0e931b7930f7d02126d04774d904c381e7d7",
+                       "sourcePath":  "skills/supabase-postgres-best-practices",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "prisma-orm-setup",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/prisma/skills.git",
+                       "commitSha":  "f55a9ed43bdd62cb51b6037c61618c8885151404",
+                       "sourcePath":  "prisma-orm-setup",
+                       "license":  "Apache-2.0",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "prisma-client-api",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/prisma/skills.git",
+                       "commitSha":  "f55a9ed43bdd62cb51b6037c61618c8885151404",
+                       "sourcePath":  "prisma-client-api",
+                       "license":  "Apache-2.0",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "test-driven-development",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/obra/superpowers.git",
+                       "commitSha":  "522986dabe61efd8bee711a6ffe30df679cf6195",
+                       "sourcePath":  "skills/test-driven-development",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "systematic-debugging",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/obra/superpowers.git",
+                       "commitSha":  "522986dabe61efd8bee711a6ffe30df679cf6195",
+                       "sourcePath":  "skills/systematic-debugging",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "verification-before-completion",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/obra/superpowers.git",
+                       "commitSha":  "522986dabe61efd8bee711a6ffe30df679cf6195",
+                       "sourcePath":  "skills/verification-before-completion",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "requesting-code-review",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/obra/superpowers.git",
+                       "commitSha":  "522986dabe61efd8bee711a6ffe30df679cf6195",
+                       "sourcePath":  "skills/requesting-code-review",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "differential-review",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/trailofbits/skills.git",
+                       "commitSha":  "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+                       "sourcePath":  "plugins/differential-review/skills/differential-review",
+                       "license":  "CC-BY-SA-4.0 / Upstream LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "semgrep",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/trailofbits/skills.git",
+                       "commitSha":  "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+                       "sourcePath":  "plugins/static-analysis/skills/semgrep",
+                       "license":  "CC-BY-SA-4.0 / Upstream LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "supply-chain-risk-auditor",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/trailofbits/skills.git",
+                       "commitSha":  "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+                       "sourcePath":  "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+                       "license":  "CC-BY-SA-4.0 / Upstream LICENSE",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "api-design-principles",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/backend-development/skills/api-design-principles",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "wcag-audit-patterns",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/accessibility-compliance/skills/wcag-audit-patterns",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "github-actions-templates",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/cicd-automation/skills/github-actions-templates",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "secrets-management",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/cicd-automation/skills/secrets-management",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "deployment-pipeline-design",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/cicd-automation/skills/deployment-pipeline-design",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "sast-configuration",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/security-scanning/skills/sast-configuration",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "stride-analysis-patterns",
+                       "sourceType":  "github",
+                       "repository":  "https://github.com/wshobson/agents.git",
+                       "commitSha":  "6bd882757248cbe78282d8625b61fec169bf3045",
+                       "sourcePath":  "plugins/security-scanning/skills/stride-analysis-patterns",
+                       "license":  "MIT",
+                       "installedAt":  "2026-12-30"
+                   },
+                   {
+                       "name":  "security-audit",
+                       "sourceType":  "github-subset",
+                       "repository":  "https://github.com/lufox-digital/security-audit-skill.git",
+                       "commitSha":  "e8807831ac502374ea6eed04bcfce81b47ce16c8",
+                       "sourcePath":  "skills/security-audit (web, API, Node.js, JS/TS, React, IaC, OWASP, CWE, supply-chain subset)",
+                       "license":  "MIT AND CC-BY-SA-4.0 (Lufox Digital GmbH)",
+                       "installedAt":  "2026-12-30"
+                   }
+               ]
+}
