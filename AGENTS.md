@@ -6,6 +6,10 @@ Read this file completely before planning, editing, testing, or committing anyth
 
 - **Product:** Live-presentation full-stack website for an **international B2B industrial machinery manufacturer** specializing in **plastic and nylon film production equipment** (single/multi-layer blown film lines, stretch film, cellophane/CPP, wide-width nylon, auxiliary systems, and turnkey plant solutions).
 - **Positioning:** Authoritative international engineering & manufacturing showcase (benchmark style: ZHUXIN Machinery, YIZUMI). **Never** design or frame it like a retail e-commerce store.
+- **Hosting & Zero-Billing Policy:**
+  - Production hosting target is **GitHub Pages via GitHub Actions** (`https://narges82.github.io/industrial-machinery-showcase/`) on a **Public personal repository** with **zero billing**.
+  - Use **ONLY** 100% free official GitHub Actions (`actions/checkout`, `actions/setup-node`, `actions/configure-pages`, `actions/upload-pages-artifact`, `actions/deploy-pages`) on `ubuntu-latest`. **Never** add paid, trial, or license-key-gated actions (such as commercial scanners or SaaS CI tokens).
+  - For Phase 2, design for **static export** (e.g., Next.js `output: "export"`, `images: { unoptimized: true }`, configurable `basePath`). Because GitHub Pages serves static assets only (no Node runtime/API routes/DB), wire the RFQ form to a free-tier static form endpoint (or `mailto:` fallback) unless the owner explicitly configures an external backend later.
 - **Current Phase:** **Phase 1 — Foundation, Skills, MCPs, Git Flow & Governance.**
   - Do **NOT** scaffold or generate the website template, `package.json` app code, or UI pages until the project owner explicitly instructs to begin Phase 2.
   - When Phase 2 begins, follow `docs/DESIGN_REFERENCE_BRIEF.md` and keep all product content in typed, schema-validated placeholder files ready for owner-supplied assets and specs.
@@ -47,6 +51,7 @@ Read this file completely before planning, editing, testing, or committing anyth
 - **Never** hardcode machine specs or copy competitor logos/text/media from benchmark sites.
 - **Never** animate layout-thrashing properties (`top`, `left`, `width`, `height`) with GSAP when `transform`, `opacity`, or `clip-path` work.
 - **Never** swallow errors silently, expose stack traces in API responses, or interpolate untrusted GitHub Actions inputs directly inside `run:` steps.
+- **Never** add paid, subscription, or license-key-gated GitHub Actions or SaaS services to CI/CD (project operates with zero billing on GitHub Free + public repo + GitHub Pages).
 - **Never** execute downloaded third-party scripts without inspecting them first.
 - **Never** start scaffolding Phase 2 website code while the user only requested Phase 1 setup.
 

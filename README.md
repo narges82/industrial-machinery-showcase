@@ -2,7 +2,12 @@
 
 Foundation repository for a live-presentation full-stack website showcasing an international **plastic and nylon film manufacturing machinery** company.
 
-> **Status:** Phase 1 complete (agent governance, full-stack skills, MCP kit, Git Flow, CI hygiene). The initial website template will be created in Phase 2 once confirmed.
+> **Status:** Phase 1 complete (agent governance, full-stack skills, MCP kit, Git Flow, zero-billing CI hygiene). The initial website template will be created in Phase 2 once confirmed.
+
+## Hosting & Billing Target
+
+- **Primary deployment target:** [GitHub Pages](https://narges82.github.io/industrial-machinery-showcase/) via **GitHub Actions** (100% free on this public personal repository — zero billing).
+- **CI/CD rule:** Workflows use only free official GitHub Actions (`actions/checkout`, `actions/setup-node`, `actions/configure-pages`, `actions/upload-pages-artifact`, `actions/deploy-pages`) and zero-dependency local validation scripts. No paid or license-key-gated actions are permitted.
 
 ## Repository Policy
 

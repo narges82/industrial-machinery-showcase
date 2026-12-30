@@ -54,3 +54,4 @@ Because final product content, photos, videos, and specs will be provided later:
 
 - Build the future template around **typed, schema-validated content files** (e.g., `src/content/machines/`, `src/content/site.ts`) so swapping real data requires zero component rewrites.
 - Use clear, realistic **English placeholder specs** clearly flagged as `sample` / `placeholder` until verified manufacturer data is delivered.
+- Design for **static export on GitHub Pages** (`https://narges82.github.io/industrial-machinery-showcase/`) with zero billing: pre-optimized static imagery, configurable `basePath`, and a free-tier static form endpoint (or `mailto:` fallback) for RFQ inquiries.
