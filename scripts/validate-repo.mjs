@@ -55,8 +55,11 @@ const SECRET_PATTERNS = [
   { label: "GitHub token", re: /\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{36,}\b/ },
   { label: "GitHub fine-grained PAT", re: /\bgithub_pat_[A-Za-z0-9_]{60,}\b/ },
   { label: "OpenAI/Stripe-like secret key", re: /\bsk-(?:live|test|proj)-[A-Za-z0-9_-]{20,}\b/ },
+  { label: "Google API key", re: /\bAIza[0-9A-Za-z_-]{35}\b/ },
+  { label: "npm access token", re: /\bnpm_[A-Za-z0-9]{36}\b/ },
   { label: "Private key block", re: /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/ },
   { label: "Slack token", re: /\bxox[baprs]-[A-Za-z0-9-]{10,}\b/ },
+  { label: "Slack webhook URL", re: /https:\/\/hooks\.slack\.com\/services\/T[A-Z0-9]+\/B[A-Z0-9]+\/[A-Za-z0-9]+/ },
 ];
 
 const errors = [];
