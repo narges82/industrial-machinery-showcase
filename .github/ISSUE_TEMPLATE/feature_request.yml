@@ -1,0 +1,37 @@
+name: Feature Request
+description: Propose a new feature or presentation section for the industrial machinery platform
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the feature or capability (in English).
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: List testable outcomes required before closing this issue.
+      placeholder: |
+        - [ ] Matches industrial machinery positioning
+        - [ ] Tested on desktop and mobile viewports
+        - [ ] English-only content verified
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Frontend / UI
+        - GSAP Motion / Live Presentation
+        - Backend / API / Database
+        - Security
+        - Testing / QA
+        - CI/CD & Deployment
+        - Agent Skills / Tooling
+    validations:
+      required: true
