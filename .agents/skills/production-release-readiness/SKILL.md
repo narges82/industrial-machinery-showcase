@@ -50,6 +50,16 @@ Run this full-stack pre-flight checklist before merging any `release/*` branch i
 
 - [ ] Health endpoint (`/api/health`) returns `200` with minimal non-sensitive status.
 - [ ] Structured server logs (no PII/secrets) and error tracking/uptime monitoring wired up.
-- [ ] Deployment target verified (Vercel preview -> production promotion, OR multi-stage Docker non-root container with healthcheck and reverse proxy TLS).
-- [ ] Rollback command/procedure verified and tested (previous Vercel deployment alias or pinned immutable Docker tag).
+- [ ] Deployment target verified (primary: **GitHub Pages via GitHub Actions** with static export, free official actions only; optional self-hosted/Vercel only if explicitly requested).
+- [ ] Rollback command/procedure verified and tested (re-deploy previous tagged commit via GitHub Actions).
 - [ ] Annotated Git tag (`vX.Y.Z`) created on `main` and `release/*` back-merged into `develop`.
+
+## 7. GitHub Pages Zero-Billing Checklist (Primary Target)
+
+- [ ] Repository remains **Public** on a personal account (GitHub Pages + Actions `ubuntu-latest` are 100% free with zero billing).
+- [ ] CI/CD workflows use **only** free official actions (`actions/checkout`, `actions/setup-node`, `actions/configure-pages`, `actions/upload-pages-artifact`, `actions/deploy-pages`) — no paid/licensed third-party actions.
+- [ ] Build produces pure static output (`out/` or `dist/`) with `basePath` / `assetPrefix` matching `/industrial-machinery-showcase` (or `/` if a custom domain is added).
+- [ ] `.nojekyll` file included in the published static directory so `_next/` or underscore-prefixed assets are served cleanly.
+- [ ] `404.html` fallback included and unoptimized/pre-sized static images (AVIF/WebP) used since Next.js image optimization server is unavailable on Pages.
+- [ ] Security notes documented: GitHub Pages does not allow custom HTTP response headers, so apply safe meta CSP where compatible, strict XSS avoidance, and client-side + external free-tier endpoint validation for RFQ forms (plus `mailto:` fallback).
+- [ ] GitHub Pages source set to **GitHub Actions** in repository settings (`Settings -> Pages -> Build and deployment -> Source: GitHub Actions`).
